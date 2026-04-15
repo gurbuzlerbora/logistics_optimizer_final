@@ -269,3 +269,16 @@ def create_folium_map(df, optimized_route, random_route):
     print("    Double-click the file to open it in your browser.")
 
     return output_path
+def print_dashboard(df, rand_metrics, opt_metrics, improvement, stats):
+    """Displays the simulation results in a clean dashboard format."""
+    print(f"\n{'='*60}")
+    print(" 📊 PERFORMANCE DASHBOARD")
+    print(f"{'='*60}")
+    print(f" Total Points       : {stats['total_points']}")
+    print(f" Avg. Package Weight: {stats['avg_weight']:.2f} kg")
+    print("-" * 60)
+    # Updated these keys to match route_optimizer.py
+    print(f" [RANDOM ROUTE]     Distance: {rand_metrics['total_distance_km']:.2f} km")
+    print(f" [OPTIMIZED ROUTE]  Distance: {opt_metrics['total_distance_km']:.2f} km")
+    print(f" [IMPROVEMENT]      {improvement['improvement_pct']:.1f}% Savings!")
+    print(f"{'='*60}\n")

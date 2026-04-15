@@ -13,7 +13,7 @@ MAP_BOUNDS = {
 
 # --- Simulation Settings ---
 NUM_DELIVERY_POINTS = 12   # Number of delivery points to be created (depot excluded)
-RANDOM_SEED = 42           # Seed value for random number generator
+RANDOM_SEED = None           # Seed value for random number generator
                            # Same seed = same result in every run (reproducibility)
 
 # --- Araç Ayarları ---
